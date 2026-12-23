@@ -31,6 +31,7 @@ It is designed to be **stable, local-first, and hackable**.
   - Wi-Fi events
 
 - **Core 2 (Ping Service)**
+
   Runs ping logic without blocking the main loop.
   Even if ping stalls or Wi-Fi glitches, UI stays responsive.
 
